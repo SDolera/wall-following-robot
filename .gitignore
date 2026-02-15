@@ -1,0 +1,17 @@
+# Object files
+*.o
+*.elf
+*.hex
+*.map
+*.lst
+
+# Build directories
+build/
+Debug/
+Release/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
